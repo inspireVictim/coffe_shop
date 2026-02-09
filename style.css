@@ -1,0 +1,479 @@
+/* Базовые стили */
+
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+}
+
+html,
+body {
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: 'Poppins', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    color: #2b2321;
+    background: #f7f3ef;
+    line-height: 1.6;
+}
+
+/* Контейнер */
+
+.container {
+    width: 100%;
+    max-width: 1120px;
+    margin: 0 auto;
+    padding: 0 16px;
+}
+
+/* Кнопки */
+
+.btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 12px 24px;
+    border-radius: 999px;
+    border: 1px solid transparent;
+    font-size: 15px;
+    font-weight: 500;
+    text-decoration: none;
+    cursor: pointer;
+    transition: all 0.2s ease;
+    white-space: nowrap;
+}
+
+.btn.primary {
+    background: linear-gradient(135deg, #7b4b2a, #c58b55);
+    color: #fff;
+    box-shadow: 0 6px 20px rgba(80, 42, 22, 0.35);
+}
+
+.btn.primary:hover {
+    transform: translateY(-1px);
+    box-shadow: 0 10px 26px rgba(80, 42, 22, 0.45);
+}
+
+.btn.ghost {
+    background: transparent;
+    color: #5e3c28;
+    border-color: rgba(94, 60, 40, 0.4);
+}
+
+.btn.ghost:hover {
+    background: rgba(94, 60, 40, 0.06);
+}
+
+.btn-full {
+    width: 100%;
+}
+
+/* Hero (лендинг) */
+
+.hero {
+    position: relative;
+    min-height: 80vh;
+    display: flex;
+    align-items: center;
+    color: #fff;
+    background:
+        linear-gradient(135deg, rgba(34, 20, 13, 0.85), rgba(125, 83, 55, 0.85)),
+        url('https://images.pexels.com/photos/312418/pexels-photo-312418.jpeg?auto=compress&cs=tinysrgb&w=1600')
+            center/cover no-repeat;
+}
+
+.hero-overlay {
+    position: absolute;
+    inset: 0;
+    background: radial-gradient(circle at top left, rgba(255, 255, 255, 0.1), transparent),
+                radial-gradient(circle at bottom right, rgba(0, 0, 0, 0.4), transparent);
+}
+
+.hero-content {
+    position: relative;
+    padding: 72px 16px 56px;
+}
+
+.hero-text {
+    max-width: 540px;
+}
+
+.hero h1 {
+    font-size: 40px;
+    line-height: 1.1;
+    margin: 0 0 16px;
+    letter-spacing: 0.02em;
+}
+
+.hero-subtitle {
+    margin: 0 0 24px;
+    font-weight: 300;
+    font-size: 16px;
+}
+
+.hero-buttons {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-bottom: 20px;
+}
+
+.hero-note {
+    font-size: 13px;
+    opacity: 0.9;
+}
+
+/* Общие секции */
+
+.section {
+    padding: 64px 0;
+}
+
+.section-alt {
+    background: #fffaf5;
+}
+
+.section-title {
+    font-size: 28px;
+    margin: 0 0 8px;
+    color: #3d281a;
+}
+
+.section-subtitle {
+    margin: 0 0 32px;
+    color: #866b5c;
+    font-size: 14px;
+}
+
+/* Меню */
+
+.menu-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 32px;
+}
+
+.menu-column {
+    background: #fff;
+    border-radius: 18px;
+    padding: 20px 20px 16px;
+    box-shadow: 0 12px 30px rgba(68, 48, 34, 0.08);
+    border: 1px solid rgba(122, 90, 68, 0.08);
+}
+
+.menu-category {
+    font-size: 18px;
+    margin: 0 0 12px;
+    color: #5a3722;
+}
+
+.menu-list {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+.menu-item {
+    padding: 6px 0;
+    border-bottom: 1px dashed rgba(165, 133, 111, 0.35);
+}
+
+.menu-item:last-child {
+    border-bottom: none;
+}
+
+.menu-item-main {
+    display: flex;
+    align-items: baseline;
+    gap: 8px;
+}
+
+.menu-item-name {
+    font-size: 14px;
+    flex: 1;
+}
+
+.menu-item-dots {
+    flex: 0 0 16px;
+    border-bottom: 1px dotted rgba(165, 133, 111, 0.8);
+    margin: 0 4px;
+}
+
+.menu-item-price {
+    font-weight: 600;
+    font-size: 14px;
+    color: #5b3926;
+}
+
+/* Бронирование */
+
+.booking-container {
+    display: grid;
+    grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr);
+    gap: 40px;
+    align-items: start;
+}
+
+.booking-text .booking-list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    color: #5d4536;
+    font-size: 14px;
+}
+
+.booking-text .booking-list li + li {
+    margin-top: 6px;
+}
+
+.booking-form-wrapper {
+    background: #fff;
+    border-radius: 18px;
+    padding: 24px 22px 20px;
+    box-shadow: 0 12px 30px rgba(68, 48, 34, 0.08);
+    border: 1px solid rgba(122, 90, 68, 0.08);
+}
+
+.booking-form {
+    margin: 0;
+}
+
+.form-group {
+    margin-bottom: 16px;
+}
+
+.form-row {
+    display: flex;
+    gap: 16px;
+}
+
+.form-row .form-group {
+    flex: 1;
+}
+
+label {
+    display: block;
+    font-size: 13px;
+    margin-bottom: 6px;
+    color: #5a3b28;
+}
+
+input[type="text"],
+input[type="tel"],
+input[type="date"],
+input[type="time"] {
+    width: 100%;
+    padding: 10px 11px;
+    border-radius: 10px;
+    border: 1px solid rgba(141, 111, 88, 0.4);
+    font-size: 14px;
+    font-family: inherit;
+    background: #fffdf8;
+    transition: border-color 0.15s ease, box-shadow 0.15s ease, background-color 0.15s ease;
+}
+
+input:focus {
+    outline: none;
+    border-color: #b57a4a;
+    box-shadow: 0 0 0 1px rgba(181, 122, 74, 0.4);
+    background: #fff;
+}
+
+.form-note {
+    margin-top: 10px;
+    font-size: 11px;
+    color: #9b7c64;
+}
+
+/* Подвал */
+
+.footer {
+    padding: 20px 0 24px;
+    border-top: 1px solid rgba(154, 125, 104, 0.3);
+    background: #f4eee8;
+}
+
+.footer-content {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 13px;
+    color: #7b6150;
+}
+
+.footer-admin-link {
+    color: #7b4b2a;
+    text-decoration: none;
+    font-weight: 500;
+    border-bottom: 1px dashed rgba(123, 75, 42, 0.4);
+}
+
+.footer-admin-link:hover {
+    border-bottom-color: transparent;
+}
+
+/* Простые страницы (book.php, admin.php) */
+
+.page-simple {
+    background: linear-gradient(135deg, #f7f0e8, #fdf6ee);
+}
+
+.simple-container,
+.admin-container {
+    padding: 40px 16px 40px;
+}
+
+.card {
+    max-width: 520px;
+    margin: 0 auto;
+    background: #fff;
+    border-radius: 18px;
+    padding: 28px 24px 24px;
+    box-shadow: 0 12px 32px rgba(68, 48, 34, 0.1);
+    border: 1px solid rgba(140, 106, 82, 0.2);
+}
+
+/* Таблица заявок */
+
+.admin-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 16px;
+    margin-bottom: 20px;
+}
+
+.table-wrapper {
+    background: #fff;
+    border-radius: 18px;
+    padding: 16px;
+    box-shadow: 0 12px 32px rgba(68, 48, 34, 0.08);
+    border: 1px solid rgba(140, 106, 82, 0.16);
+    overflow-x: auto;
+}
+
+.data-table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 13px;
+}
+
+.data-table thead {
+    background: #f3e4d7;
+}
+
+.data-table th,
+.data-table td {
+    padding: 8px 10px;
+    text-align: left;
+    border-bottom: 1px solid rgba(212, 187, 166, 0.6);
+}
+
+.data-table th {
+    font-weight: 600;
+    color: #4d3223;
+}
+
+.data-table tbody tr:nth-child(even) {
+    background: #fdf6ee;
+}
+
+/* Alerts */
+
+.alert {
+    padding: 10px 12px;
+    border-radius: 10px;
+    font-size: 13px;
+    margin-bottom: 16px;
+}
+
+.alert-error {
+    background: #ffe9e4;
+    color: #8a261b;
+    border: 1px solid #f3b0a0;
+}
+
+.alert-ok {
+    background: #e6f6e8;
+    color: #226b33;
+    border: 1px solid #9cd0a7;
+}
+
+/* Админка: управление меню */
+
+.admin-section {
+    margin-bottom: 32px;
+}
+
+.admin-card {
+    max-width: 720px;
+}
+
+.inline-form {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.inline-input {
+    max-width: 90px;
+    padding: 6px 8px;
+    border-radius: 8px;
+    border: 1px solid rgba(141, 111, 88, 0.5);
+    font-size: 13px;
+    font-family: inherit;
+    background: #fffdf8;
+}
+
+/* Адаптивность */
+
+@media (max-width: 768px) {
+    .hero {
+        min-height: 70vh;
+    }
+
+    .hero h1 {
+        font-size: 30px;
+    }
+
+    .hero-subtitle {
+        font-size: 14px;
+    }
+
+    .booking-container {
+        grid-template-columns: 1fr;
+    }
+
+    .form-row {
+        flex-direction: column;
+    }
+
+    .footer-content {
+        flex-direction: column;
+        gap: 6px;
+        text-align: center;
+    }
+}
+
+@media (max-width: 480px) {
+    .hero {
+        min-height: 60vh;
+    }
+
+    .hero-content {
+        padding-top: 56px;
+        padding-bottom: 40px;
+    }
+
+    .hero h1 {
+        font-size: 26px;
+    }
+
+    .hero-buttons {
+        flex-direction: column;
+        align-items: stretch;
+    }
+}
+
